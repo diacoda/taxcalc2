@@ -1,0 +1,70 @@
+{
+  "federal": {
+    "baseRates": {
+      "brackets": [57375, 114750, 177882, 253414],
+      "rates":    [0.145, 0.205, 0.26, 0.29, 0.33]
+    },
+    "lowestRateForCredits": 0.145,
+    "bpaMin": 14538,
+    "bpaMax": 16129,
+    "bpaPhaseoutStart": 0,
+    "bpaPhaseoutEnd": 0,
+    "ageAmountBase": 9028,
+    "ageAmountReductionStart": 45522,
+    "ageAmountReductionRate": 0.15,
+    "eligibleDividendGrossUp": 1.38,
+    "nonEligibleDividendGrossUp": 1.15,
+    "fedEligibleDtcRateOnGrossedUp": 0.150198,
+    "fedNonEligibleDtcRateOnGrossedUp": 0.090301,
+    "capitalGainsInclusion": 0.50
+  },
+  "provinces": {
+    "ON": {
+      "provinceCode": "ON",
+      "baseRates": {
+        "brackets": [52886, 105775, 150000, 220000],
+        "rates":    [0.0505, 0.0915, 0.1116, 0.1216, 0.1316]
+      },
+      "basicPersonalAmount": 12747,
+      "basicCreditRate": 0.0505,
+      "hasSurtax": true,
+      "surtaxThreshold1": 5710.00,
+      "surtaxRate1": 0.20,
+      "surtaxThreshold2": 7307.00,
+      "surtaxRate2": 0.36,
+      "eligibleDividendCreditRateOnGrossedUp": 0.10,
+      "nonEligibleDividendCreditRateOnGrossedUp": 0.029863
+    },
+    "BC": {
+      "provinceCode": "BC",
+      "baseRates": {
+        "brackets": [49279, 98560, 113158, 137407, 186306, 259829],
+        "rates":    [0.0506, 0.077, 0.105, 0.1229, 0.147, 0.168, 0.205]
+      },
+      "basicPersonalAmount": 12932,
+      "basicCreditRate": 0.0506,
+      "hasSurtax": false,
+      "surtaxThreshold1": null,
+      "surtaxRate1": null,
+      "surtaxThreshold2": null,
+      "surtaxRate2": null,
+      "eligibleDividendCreditRateOnGrossedUp": 0.12,
+      "nonEligibleDividendCreditRateOnGrossedUp": 0.0196
+    }
+  },
+  "payroll": {
+    "cppBasicExemption": 3500.00,
+    "ympe": 71300.00,
+    "yampe": 81200.00,
+    "cppEmployeeRate": 0.0595,
+    "cpp2EmployeeRate": 0.04,
+    "eiMie": 65700.00,
+    "eiEmployeeRate": 0.0164
+  },
+  "oas": {
+    "threshold": 93454.00,
+    "rate": 0.15
+  }
+}
+
+
