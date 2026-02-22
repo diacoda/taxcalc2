@@ -8,7 +8,7 @@ public class TaxCalculator2025Tests
     [Fact]
     public void SalaryOnly_ON_50k_ComputesExpected_TaxesAndNet()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 40,
             isRetired: false,
@@ -35,7 +35,7 @@ public class TaxCalculator2025Tests
     [Fact]
     public void OASClawback_AtThreshold_IsZero()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 68,
             isRetired: true,
@@ -59,7 +59,7 @@ public class TaxCalculator2025Tests
     [Fact]
     public void OASClawback_1000OverThreshold_Is15PercentOfExcess()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 68,
             isRetired: true,
@@ -81,7 +81,7 @@ public class TaxCalculator2025Tests
     [Fact]
     public void Retired_FlagsOut_CPP_EI()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 70,
             isRetired: true,
@@ -106,7 +106,7 @@ public class TaxCalculator2025Tests
     [Fact]
     public void RetiredAt55_NoDividendsOrCapitalGains()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 55,
             isRetired: false,
@@ -136,7 +136,7 @@ public class TaxCalculator2025Tests
     /*[Fact]
     public void DividendsAndCapitalGains_AffectTaxCredits()
     {
-        var sut = new Calculator(
+        var sut = new CalculatorContext(
             taxableYear: 2025,
             age: 50,
             isRetired: false,
