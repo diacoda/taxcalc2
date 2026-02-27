@@ -42,6 +42,8 @@ public sealed class JsonTaxTablesProvider : ITaxTablesProvider
 
     private static void Validate(TaxTables t)
     {
+        if (t.OntarioHealthPremium is null)
+            throw new InvalidOperationException("OntarioHealthPremium policy missing.");
         if (t.Federal is null)
             throw new InvalidOperationException("Federal policy missing.");
         if (t.Payroll is null)

@@ -1,7 +1,7 @@
 namespace TaxCalculator.Tables;
 
-public class OasPolicy
+public sealed class OasPolicy
 {
-    public decimal Threshold { get; set; }
-    public decimal Rate { get; set; }
+    public decimal Threshold { get; init; }  // Net income at which clawback starts
+    public decimal Rate      { get; init; }  // 0.15
 }

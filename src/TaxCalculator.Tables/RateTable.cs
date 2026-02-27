@@ -1,7 +1,12 @@
 namespace TaxCalculator.Tables;
 
-public class RateTable
+/// <summary>
+/// Progressive tax bracket table.
+/// Brackets = upper bounds of each band except the top.
+/// Rates has one more entry than Brackets.
+/// </summary>
+public sealed class RateTable
 {
-    public decimal[] Brackets { get; set; } = Array.Empty<decimal>();
-    public decimal[] Rates { get; set; } = Array.Empty<decimal>();
+    public decimal[] Brackets { get; init; } = [];
+    public decimal[] Rates    { get; init; } = [];
 }

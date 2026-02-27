@@ -1,13 +1,11 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net9.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
   </PropertyGroup>
-
   <ItemGroup>
-    <ProjectReference Include="../TaxCalculator.Tables/TaxCalculator.Tables.csproj" />
+    <ProjectReference Include="..\TaxCalculator.Tables\TaxCalculator.Tables.csproj" />
   </ItemGroup>
-
 </Project>

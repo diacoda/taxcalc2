@@ -1,7 +1,10 @@
 using TaxCalculator.Core.Providers;
 using TaxCalculator.Tables;
 namespace TaxCalculator;
-
+// NOT USED: 
+// This is a fallback provider that tries to load tax tables from JSON,
+// but if it fails (e.g., file not found, invalid format), it falls back to hardcoded 2025 tables.
+// This allows the application to continue functioning even if the external data source is unavailable or corrupted.
 public sealed class ResilientTaxTablesProvider : ITaxTablesProvider
 {
     private readonly ITaxTablesProvider _primary;
